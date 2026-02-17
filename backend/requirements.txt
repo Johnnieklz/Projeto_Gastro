@@ -1,0 +1,6 @@
+flask
+python-dotenv
+supabase
+flask-cors
+fastapi
+uvicorn
